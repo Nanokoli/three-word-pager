@@ -1,7 +1,7 @@
 const { mkdirSync, writeFileSync } = require('node:fs');
 
-const headline = 'Duplicate Orders Detected';
-const reason = 'checkout retried until the pizza guy asked for a loading dock';
+const headline = 'Paychecks Issued Hourly';
+const reason = 'cron typo. Still no tickets.';
 const entry = `${headline} (${reason})`;
 
 if (process.argv.includes('--preview')) {
